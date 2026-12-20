@@ -1,0 +1,8 @@
+{
+  "name": "pixel-byte-io",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "npx firebase-tools deploy --only hosting"
+  }
+}
